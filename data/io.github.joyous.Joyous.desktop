@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Joyous
+GenericName=Controller Tester
+Comment=Test gamepads, joysticks, and throttles
+Exec=joyous
+TryExec=joyous
+Icon=io.github.joyous.Joyous
+Terminal=false
+Categories=Utility;
+Keywords=Gamepad;Controller;Joystick;Throttle;HOTAS;

@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="820" height="330" viewBox="0 0 820 330">
+  <defs>
+    <linearGradient id="face-shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="@shell-top@"/>
+      <stop offset="1" stop-color="@shell-bottom@"/>
+    </linearGradient>
+    <linearGradient id="metal-shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="@metal-top@"/>
+      <stop offset="1" stop-color="@metal-bottom@"/>
+    </linearGradient>
+    <linearGradient id="grip-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="@lip@"/>
+      <stop offset="1" stop-color="@grip-material@"/>
+    </linearGradient>
+    <radialGradient id="thumb-cap" cx="38%" cy="34%" r="68%">
+      <stop offset="0" stop-color="@lip@"/>
+      <stop offset="1" stop-color="@grip-material@"/>
+    </radialGradient>
+    <radialGradient id="key-cap" cx="40%" cy="30%" r="70%">
+      <stop offset="0" stop-color="@key@"/>
+      <stop offset="1" stop-color="@body@"/>
+    </radialGradient>
+    <!-- Front elevations. Live control centers use the same coordinates. -->
+    <g id="pad-generic">
+      <path d="M265 56C288 47 318 51 337 54C354 57 360 74 369 81
+               Q376 87 392 86H428Q444 87 451 81C460 74 466 57 483 54
+               C502 51 532 47 555 56C574 64 588 85 597 117
+               C606 149 610 194 607 228C606 255 595 278 578 285
+               C550 297 521 276 502 241C490 252 470 253 452 245
+               C438 238 431 227 426 225H394C389 227 382 238 368 245
+               C350 253 330 252 318 241C299 276 270 297 242 285
+               C225 278 214 255 213 228C210 194 214 149 223 117
+               C232 85 246 64 265 56Z" fill="@shadow@" opacity=".55"/>
+      <path d="M265 52C288 43 318 47 337 50C354 53 360 70 369 77
+               Q376 83 392 82H428Q444 83 451 77C460 70 466 53 483 50
+               C502 47 532 43 555 52C574 60 588 81 597 113
+               C606 145 610 190 607 224C606 251 595 274 578 281
+               C550 293 521 272 502 237C490 248 470 249 452 241
+               C438 234 431 223 426 221H394C389 223 382 234 368 241
+               C350 249 330 248 318 237C299 272 270 293 242 281
+               C225 274 214 251 213 224C210 190 214 145 223 113
+               C232 81 246 60 265 52Z" fill="url(#face-shell)" stroke="@edge@" stroke-width="1.6"/>
+      <path d="M267 54C289 46 318 49 336 52M484 52C502 49 531 46 553 54"
+            fill="none" stroke="@highlight@" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M225 113C215 145 214 195 217 229Q220 252 232 266
+               C247 254 244 227 241 203L228 144Z
+               M595 113C605 145 606 195 603 229Q600 252 588 266
+               C573 254 576 227 579 203L592 144Z"
+            fill="url(#grip-grad)" stroke="@detail@" stroke-width=".8"/>
+      <path d="M315 194C277 202 252 181 243 155C232 122 255 89 290 82
+               C324 76 351 103 352 131C354 158 365 171 382 178
+               M505 194C543 202 568 181 577 155C588 122 565 89 530 82
+               C496 76 469 103 468 131C466 158 455 171 438 178"
+            fill="none" stroke="@detail@" stroke-width="1.3" opacity=".8"/>
+    </g>
+    <g id="pad-xbox">
+      <path d="M287 46Q313 39 345 45Q358 49 374 49H446Q462 49 475 45
+               Q507 39 533 46C554 51 567 67 578 93
+               C596 140 611 201 607 254C605 276 593 299 576 308
+               Q566 314 556 309C542 300 526 279 505 256Q487 235 457 236H363
+               Q333 235 315 256C294 279 278 300 264 309Q254 314 244 308
+               C227 299 215 276 213 254C209 201 224 140 242 93
+               C253 67 266 51 287 46Z" fill="@shadow@" opacity=".55"/>
+      <path d="M287 42Q313 35 345 41Q358 45 374 45H446Q462 45 475 41
+               Q507 35 533 42C554 47 567 63 578 89
+               C596 136 611 197 607 250C605 272 593 295 576 304
+               Q566 310 556 305C542 296 526 275 505 252Q487 231 457 232H363
+               Q333 231 315 252C294 275 278 296 264 305Q254 310 244 304
+               C227 295 215 272 213 250C209 197 224 136 242 89
+               C253 63 266 47 287 42Z" fill="url(#face-shell)" stroke="@edge@" stroke-width="1.6"/>
+      <path d="M289 44Q313 38 344 43Q358 47 374 47H446Q462 47 476 43Q507 38 531 44"
+            fill="none" stroke="@highlight@" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M244 89Q254 63 280 57Q312 48 348 49H472Q508 48 540 57Q566 63 576 89
+               M241 302Q266 304 295 267L315 252 M579 302Q554 304 525 267L505 252"
+            fill="none" stroke="@detail@" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M225 186C222 222 225 258 237 282M595 186C598 222 595 258 583 282"
+            fill="none" stroke="@detail@" stroke-width="1" stroke-dasharray="2 3" opacity=".65"/>
+    </g>
+    <g id="pad-switch">
+      <path d="M286 46Q313 38 336 40L351 46H469L484 40Q507 38 534 46
+               C558 52 575 72 582 95C592 134 596 171 600 215
+               C605 257 595 290 569 300C548 309 528 291 515 265L503 242
+               Q496 226 479 226H341Q324 226 317 242L305 265
+               C292 291 272 309 251 300C225 290 215 257 220 215
+               C224 171 228 134 238 95C245 72 262 52 286 46Z" fill="@shadow@" opacity=".55"/>
+      <path d="M286 42Q313 34 336 36L351 42H469L484 36Q507 34 534 42
+               C558 48 575 68 582 91C592 130 596 167 600 211
+               C605 253 595 286 569 296C548 305 528 287 515 261L503 238
+               Q496 222 479 222H341Q324 222 317 238L305 261
+               C292 287 272 305 251 296C225 286 215 253 220 211
+               C224 167 228 130 238 91C245 68 262 48 286 42Z"
+            fill="url(#face-shell)" stroke="@edge@" stroke-width="1.6"/>
+      <path d="M289 44Q313 37 335 39L351 44H469L485 39Q507 37 531 44"
+            fill="none" stroke="@highlight@" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M229 150C226 178 222 196 221 219C219 257 230 287 251 296
+               C273 305 293 282 305 257L320 230C289 202 259 169 237 114Z
+               M591 150C594 178 598 196 599 219C601 257 590 287 569 296
+               C547 305 527 282 515 257L500 230C531 202 561 169 583 114Z"
+            fill="url(#grip-grad)" stroke="@detail@" stroke-width=".9"/>
+      <path d="M260 71Q280 52 330 51H490Q540 52 560 71" fill="none" stroke="@detail@" stroke-width="1.2"/>
+      <circle cx="395" cy="212" r="2" fill="@accent@"/><circle cx="405" cy="212" r="2" fill="@detail@"/>
+      <circle cx="415" cy="212" r="2" fill="@detail@"/><circle cx="425" cy="212" r="2" fill="@detail@"/>
+    </g>
+    <g id="pad-playstation">
+      <path d="M249 59L273 51Q300 47 329 49Q359 40 410 40Q461 40 491 49
+               Q520 47 547 51L571 59C592 94 610 147 615 200
+               C622 251 607 296 583 306Q571 311 557 308L547 308
+               C537 296 525 258 508 229Q496 209 477 215
+               Q468 217 458 217H362Q352 217 343 215Q324 209 312 229
+               C295 258 283 296 273 308L263 308Q249 311 237 306
+               C213 296 198 251 205 200C210 147 228 94 249 59Z" fill="@shadow@" opacity=".55"/>
+      <path d="M249 55L273 47Q300 43 329 45Q359 36 410 36Q461 36 491 45
+               Q520 43 547 47L571 55C592 90 610 143 615 196
+               C622 247 607 292 583 302Q571 307 557 304L547 304
+               C537 292 525 254 508 225Q496 205 477 211
+               Q468 213 458 213H362Q352 213 343 211Q324 205 312 225
+               C295 254 283 292 273 304L263 304Q249 307 237 302
+               C213 292 198 247 205 196C210 143 228 90 249 55Z"
+            fill="url(#face-shell)" stroke="@edge@" stroke-width="1.6"/>
+      <path d="M251 56L273 49Q300 45 329 47M491 47Q520 45 547 49L569 56"
+            fill="none" stroke="@highlight@" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M326 52C331 79 344 101 332 127C318 158 287 165 263 303L273 304
+               C283 292 295 254 312 225Q324 205 343 211Q352 213 362 213H458
+               Q468 213 477 211Q496 205 508 225C525 254 537 292 547 304L557 303
+               C533 165 502 158 488 127C476 101 489 79 494 52Z"
+            fill="url(#grip-grad)" stroke="@detail@" stroke-width="1"/>
+    </g>
+    <g id="yoke">
+      <path d="M298 217l33-57h162l33 57v55l-28 16H326l-28-16Z" fill="@shadow@" opacity=".5"/>
+      <path d="M296 211l33-57h162l33 57v55l-28 16H324l-28-16Z" fill="url(#face-shell)" stroke="@edge@" stroke-width="1.8"/>
+      <path d="M296 211l30 20h168l30-20M326 231v49m168-49v49" fill="none" stroke="@detail@" opacity=".6"/>
+      <rect x="386" y="176" width="48" height="24" rx="5" fill="@recess@" stroke="@detail@"/>
+    </g>
+  </defs>
+  <!-- controls -->
+</svg>
